@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-37fxchfa> <head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="Astro v5.18.2"><meta name="description" content="Aaron Powell — mathematician and social scientist working at the intersection of math, CS, and quantitative modeling."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous"><title>Projects · Aaron Powell</title><script>
+  (function () {
+    function track(eventName, params) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params || {});
+      }
+    }
+
+    window.portfolioAnalytics = {
+      track: track,
+      cvDownload: function (extra) {
+        track('cv_download', extra || {});
+      },
+      projectClick: function (extra) {
+        track('project_click', extra || {});
+      },
+      protectedUnlockAttempt: function (extra) {
+        track('protected_unlock_attempt', extra || {});
+      },
+      protectedUnlockSuccess: function (extra) {
+        track('protected_unlock_success', extra || {});
+      },
+    };
+
+    document.addEventListener(
+      'click',
+      function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('[data-ga-event]') : null;
+        if (!el) return;
+        var name = el.getAttribute('data-ga-event');
+        if (!name) return;
+        var params = {};
+        var label = el.getAttribute('data-ga-label');
+        var linkUrl = el.getAttribute('data-ga-url') || el.getAttribute('href');
+        if (label) params.event_label = label;
+        if (linkUrl) params.link_url = linkUrl;
+        track(name, params);
+      },
+      true
+    );
+  })();
+</script><link rel="stylesheet" href="/_astro/index.DIxW88Pv.css">
+<style>.links[data-astro-cid-2hwget37]{margin-top:var(--space-3);font-size:var(--text-sm)}.item-title[data-astro-cid-2hwget37]{font-size:var(--text-xl)}.project-thumb[data-astro-cid-2hwget37]{display:block;margin:var(--space-3) 0;max-width:28rem;border:1px solid var(--color-line-soft);background:#0b0b12}.project-thumb[data-astro-cid-2hwget37] img[data-astro-cid-2hwget37]{display:block;width:100%;height:auto}
+</style></head> <body data-astro-cid-37fxchfa> <div class="site-shell" data-astro-cid-37fxchfa> <header class="site-nav" data-astro-cid-37fxchfa> <a class="site-nav__brand" href="/" data-astro-cid-37fxchfa>Aaron Powell</a> <nav class="site-nav__links" aria-label="Primary" data-astro-cid-37fxchfa> <a href="/" class="site-nav__link" data-astro-cid-37fxchfa> About </a><a href="/projects/" class="site-nav__link is-active" aria-current="page" data-astro-cid-37fxchfa> Projects </a><a href="/research/" class="site-nav__link" data-astro-cid-37fxchfa> Research </a><a href="/cv/" class="site-nav__link" data-astro-cid-37fxchfa> CV </a><a href="/writing/" class="site-nav__link" data-astro-cid-37fxchfa> Writing </a> </nav> </header> <main class="site-main" data-astro-cid-37fxchfa>  <header class="page-header" data-astro-cid-2hwget37> <h1 data-astro-cid-2hwget37>Projects</h1> <p data-astro-cid-2hwget37>Selected public work from GitHub plus teasers for private modules. BattleStats is a project entry here—not the site homepage.</p> </header> <ul class="list-plain" data-astro-cid-2hwget37> <li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · TypeScript, Next.js, sports analytics, product </p> <h2 class="item-title" data-astro-cid-2hwget37>BattleStats</h2> <a class="project-thumb" href="/projects/battlestats/" data-ga-event="project_click" data-ga-label="BattleStats · image" data-ga-url="/projects/battlestats/" data-astro-cid-2hwget37> <img src="/projects/battlestats/home.png" alt="" loading="lazy" width="640" height="360" data-astro-cid-2hwget37> </a> <p class="muted" data-astro-cid-2hwget37>In-browser basketball battle-stats tracker—“Win the Game within the Game.” Next.js / TypeScript app for live game setup, custom offensive &amp; defensive metrics, history, and coaching workflows (Handel Hoops).</p> <p class="links" data-astro-cid-2hwget37> <a href="/projects/battlestats/" data-ga-event="project_click" data-ga-label="BattleStats · demo" data-ga-url="/projects/battlestats/" data-astro-cid-2hwget37>
+Details & screenshots
+</a>  · <a href="https://github.com/apowell1/BattleStats" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="BattleStats" data-ga-url="https://github.com/apowell1/BattleStats" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> protected  · quant, HMM, GGMM, Python, Monte Carlo </p> <h2 class="item-title" data-astro-cid-2hwget37>Daylight Financial Modeling</h2>  <p class="muted" data-astro-cid-2hwget37>Synthetic GGMM–HMM scenario framework for hardware-startup P&amp;L paths, Monte Carlo tails, and sensitivity sweeps.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/DaylightFinancialModeling" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Daylight Financial Modeling" data-ga-url="https://github.com/apowell1/DaylightFinancialModeling" data-astro-cid-2hwget37>
+GitHub
+</a>   · <a href="/protected/daylight-financial-modeling/" data-ga-event="project_click" data-ga-label="Daylight Financial Modeling · protected" data-ga-url="/protected/daylight-financial-modeling/" data-astro-cid-2hwget37>Request access / enter password</a>   </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · CNN, deep learning, CuPy, LIME, Math 156 </p> <h2 class="item-title" data-astro-cid-2hwget37>Math 156 CNN (from scratch)</h2>  <p class="muted" data-astro-cid-2hwget37>Custom CuPy/NumPy CNN stack—im2col convolution, batch norm, stochastic pooling, Softmax-CE—with LIME explanations on image predictions.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/Math-156-CNN-Final-Project" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Math 156 CNN (from scratch)" data-ga-url="https://github.com/apowell1/Math-156-CNN-Final-Project" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · biostatistics, regression, MICE, Python, clinical data </p> <h2 class="item-title" data-astro-cid-2hwget37>PRP Outcomes Study</h2>  <p class="muted" data-astro-cid-2hwget37>Statistical analysis of platelet-rich plasma (PRP) injection outcomes—cleaning, MICE imputation, robust scaling, and regression / classification models of functional change.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/PRP_Study" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="PRP Outcomes Study" data-ga-url="https://github.com/apowell1/PRP_Study" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · OR-Tools, optimization, routing, geospatial, Python </p> <h2 class="item-title" data-astro-cid-2hwget37>Grocery Route Optimization</h2>  <p class="muted" data-astro-cid-2hwget37>Time-budgeted shopping routes via Google Places, OpenRouteService matrices, and a two-stage OR-Tools vehicle-routing solve.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/GroceryRoutes" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Grocery Route Optimization" data-ga-url="https://github.com/apowell1/GroceryRoutes" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · RAG, product, HTML, support tooling </p> <h2 class="item-title" data-astro-cid-2hwget37>Daylight Computer workspace</h2>  <p class="muted" data-astro-cid-2hwget37>Product workspace for Daylight Computer—DC-1 app surface, brand corpus, complaints intake, support RAG, and FAQ UI.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/Daylight" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Daylight Computer workspace" data-ga-url="https://github.com/apowell1/Daylight" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · statistics, Jupyter, Python, EDA </p> <h2 class="item-title" data-astro-cid-2hwget37>Carvana Statistical Analysis</h2>  <p class="muted" data-astro-cid-2hwget37>Applied statistical modeling over vehicle listing / sales-style data in Jupyter (private methods and notebooks).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/CarvanaStatisticalAnalysis" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Carvana Statistical Analysis" data-ga-url="https://github.com/apowell1/CarvanaStatisticalAnalysis" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · Python, automation, scraping </p> <h2 class="item-title" data-astro-cid-2hwget37>Job Pipeline</h2>  <p class="muted" data-astro-cid-2hwget37>Python tooling for scraping, tracking, and organizing application workflows.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/JobPipeline" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Job Pipeline" data-ga-url="https://github.com/apowell1/JobPipeline" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · Python, audio, ML pipeline </p> <h2 class="item-title" data-astro-cid-2hwget37>Voice Pipeline</h2>  <p class="muted" data-astro-cid-2hwget37>Python pipeline for speech / voice processing workflows (private implementation).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/voice-pipeline" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Voice Pipeline" data-ga-url="https://github.com/apowell1/voice-pipeline" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · C++, games, systems </p> <h2 class="item-title" data-astro-cid-2hwget37>Flatulan (C++ game)</h2>  <p class="muted" data-astro-cid-2hwget37>Classic C++ console game (Flatulan) with Xcode project layout—grid world, actors, and turn-based combat logic.</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/CppGame" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Flatulan (C++ game)" data-ga-url="https://github.com/apowell1/CppGame" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> public  · Apps Script, Gmail, automation </p> <h2 class="item-title" data-astro-cid-2hwget37>Gmail Cleaner</h2>  <p class="muted" data-astro-cid-2hwget37>Google Apps Script utilities to strip quote tails from thread bodies and tidy Gmail messages (dry-run aware).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/GmailCleaner" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Gmail Cleaner" data-ga-url="https://github.com/apowell1/GmailCleaner" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · Python, productivity </p> <h2 class="item-title" data-astro-cid-2hwget37>Meal Planner</h2>  <p class="muted" data-astro-cid-2hwget37>Python meal-planning utility (private).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/MealPlanner" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Meal Planner" data-ga-url="https://github.com/apowell1/MealPlanner" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · Jupyter, career </p> <h2 class="item-title" data-astro-cid-2hwget37>Professional Development notes</h2>  <p class="muted" data-astro-cid-2hwget37>Jupyter notebooks for professional-development tracking and reflection (private; repo spelling ProfDevelopement).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1/ProfDevelopement" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Professional Development notes" data-ga-url="https://github.com/apowell1/ProfDevelopement" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li><li data-astro-cid-2hwget37> <p class="item-meta" data-astro-cid-2hwget37> teaser  · TypeScript, org </p> <h2 class="item-title" data-astro-cid-2hwget37>Brewery</h2>  <p class="muted" data-astro-cid-2hwget37>TypeScript project under apowell1Organization (private org repo).</p> <p class="links" data-astro-cid-2hwget37>  <a href="https://github.com/apowell1Organization/Brewery" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="Brewery" data-ga-url="https://github.com/apowell1Organization/Brewery" data-astro-cid-2hwget37>
+GitHub
+</a>    </p> </li> </ul> </main> <footer class="site-footer" data-astro-cid-37fxchfa> <p data-astro-cid-37fxchfa>
+© 2026 Aaron Powell ·
+<a href="https://www.linkedin.com/in/aaronpowell-ucla/" rel="noopener noreferrer" data-astro-cid-37fxchfa>LinkedIn</a> ·
+<a href="https://github.com/apowell1" rel="noopener noreferrer" data-astro-cid-37fxchfa>GitHub</a> </p> </footer> </div> </body></html> 

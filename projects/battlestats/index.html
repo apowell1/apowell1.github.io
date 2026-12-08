@@ -1,0 +1,59 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-37fxchfa> <head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="Astro v5.18.2"><meta name="description" content="Basketball BattleStats — in-browser battle-stats tracker for coaches. Win the game within the game."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous"><title>BattleStats · Aaron Powell</title><script>
+  (function () {
+    function track(eventName, params) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params || {});
+      }
+    }
+
+    window.portfolioAnalytics = {
+      track: track,
+      cvDownload: function (extra) {
+        track('cv_download', extra || {});
+      },
+      projectClick: function (extra) {
+        track('project_click', extra || {});
+      },
+      protectedUnlockAttempt: function (extra) {
+        track('protected_unlock_attempt', extra || {});
+      },
+      protectedUnlockSuccess: function (extra) {
+        track('protected_unlock_success', extra || {});
+      },
+    };
+
+    document.addEventListener(
+      'click',
+      function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('[data-ga-event]') : null;
+        if (!el) return;
+        var name = el.getAttribute('data-ga-event');
+        if (!name) return;
+        var params = {};
+        var label = el.getAttribute('data-ga-label');
+        var linkUrl = el.getAttribute('data-ga-url') || el.getAttribute('href');
+        if (label) params.event_label = label;
+        if (linkUrl) params.link_url = linkUrl;
+        track(name, params);
+      },
+      true
+    );
+  })();
+</script><style>.shot-grid[data-astro-cid-wcccgsqf]{list-style:none;margin:var(--space-5) 0 0;padding:0;display:grid;gap:var(--space-6)}.shot[data-astro-cid-wcccgsqf] figure[data-astro-cid-wcccgsqf]{margin:0}.shot[data-astro-cid-wcccgsqf] img[data-astro-cid-wcccgsqf]{display:block;width:100%;height:auto;border:1px solid var(--color-line-soft);background:#0b0b12}.shot[data-astro-cid-wcccgsqf] figcaption[data-astro-cid-wcccgsqf]{margin-top:var(--space-3);font-size:var(--text-sm);color:var(--color-ink-muted)}#bs-shots[data-astro-cid-wcccgsqf]{margin-top:var(--space-7);font-family:var(--font-display)}
+</style>
+<link rel="stylesheet" href="/_astro/index.DIxW88Pv.css"></head> <body data-astro-cid-37fxchfa> <div class="site-shell" data-astro-cid-37fxchfa> <header class="site-nav" data-astro-cid-37fxchfa> <a class="site-nav__brand" href="/" data-astro-cid-37fxchfa>Aaron Powell</a> <nav class="site-nav__links" aria-label="Primary" data-astro-cid-37fxchfa> <a href="/" class="site-nav__link" data-astro-cid-37fxchfa> About </a><a href="/projects/" class="site-nav__link is-active" aria-current="page" data-astro-cid-37fxchfa> Projects </a><a href="/research/" class="site-nav__link" data-astro-cid-37fxchfa> Research </a><a href="/cv/" class="site-nav__link" data-astro-cid-37fxchfa> CV </a><a href="/writing/" class="site-nav__link" data-astro-cid-37fxchfa> Writing </a> </nav> </header> <main class="site-main" data-astro-cid-37fxchfa>  <header class="page-header" data-astro-cid-wcccgsqf> <p class="item-meta" data-astro-cid-wcccgsqf>Project · TypeScript · Next.js · sports analytics</p> <h1 data-astro-cid-wcccgsqf>BattleStats</h1> <p data-astro-cid-wcccgsqf>
+Mobile-first basketball coaching app for tracking the “game within the game.” Set teams and
+      colors, pick custom offensive and defensive metrics, and capture live battle stats with history
+      and reports. Powered by Handel Hoops.
+</p> <div class="btn-row" style="margin-top: 1rem;" data-astro-cid-wcccgsqf> <a class="btn btn--primary" href="https://github.com/apowell1/BattleStats" rel="noopener noreferrer" data-ga-event="project_click" data-ga-label="BattleStats GitHub" data-ga-url="https://github.com/apowell1/BattleStats" data-astro-cid-wcccgsqf>GitHub</a> <a class="btn btn--ghost" href="/projects/" data-astro-cid-wcccgsqf>All projects</a> </div> </header> <section class="prose" aria-labelledby="bs-overview" data-astro-cid-wcccgsqf> <h2 id="bs-overview" data-astro-cid-wcccgsqf>Overview</h2> <p data-astro-cid-wcccgsqf>
+BattleStats replaces ad-hoc clipboards with a focused dark UI: start a game, choose up to six
+      metrics (3PA, points in the paint, turnovers, defensive stops, and more—or add custom stats),
+      then track and review. Built as a Next.js / TypeScript static app with a polished setup flow and
+      in-app instructions.
+</p> <p data-astro-cid-wcccgsqf>
+Source lives in a private repository. Screenshots below are from the live v1.2 build (previously
+      hosted at the github.io root; this portfolio is now the homepage).
+</p> </section> <section aria-labelledby="bs-shots" data-astro-cid-wcccgsqf> <h2 id="bs-shots" data-astro-cid-wcccgsqf>Screenshots</h2> <ul class="shot-grid" data-astro-cid-wcccgsqf> <li class="shot" data-astro-cid-wcccgsqf> <figure data-astro-cid-wcccgsqf> <img src="/projects/battlestats/home.png" alt="BattleStats home screen with New Game, History, and Instructions" loading="lazy" width="1200" height="800" data-astro-cid-wcccgsqf> <figcaption data-astro-cid-wcccgsqf>Home — New Game, History, Instructions (v1.2)</figcaption> </figure> </li><li class="shot" data-astro-cid-wcccgsqf> <figure data-astro-cid-wcccgsqf> <img src="/projects/battlestats/setup.png" alt="BattleStats game setup with team colors and offensive/defensive stat tiles" loading="lazy" width="1200" height="800" data-astro-cid-wcccgsqf> <figcaption data-astro-cid-wcccgsqf>Setup — teams, colors, and selectable battle stats (up to 6)</figcaption> </figure> </li><li class="shot" data-astro-cid-wcccgsqf> <figure data-astro-cid-wcccgsqf> <img src="/projects/battlestats/instructions.png" alt="BattleStats instructions modal with help topics" loading="lazy" width="1200" height="800" data-astro-cid-wcccgsqf> <figcaption data-astro-cid-wcccgsqf>In-app instructions — setup, tracking, reports, and pro tips</figcaption> </figure> </li><li class="shot" data-astro-cid-wcccgsqf> <figure data-astro-cid-wcccgsqf> <img src="/projects/battlestats/og-image.jpg" alt="BattleStats Open Graph marketing image" loading="lazy" width="1200" height="800" data-astro-cid-wcccgsqf> <figcaption data-astro-cid-wcccgsqf>Brand / share image</figcaption> </figure> </li> </ul> </section>  </main> <footer class="site-footer" data-astro-cid-37fxchfa> <p data-astro-cid-37fxchfa>
+© 2026 Aaron Powell ·
+<a href="https://www.linkedin.com/in/aaronpowell-ucla/" rel="noopener noreferrer" data-astro-cid-37fxchfa>LinkedIn</a> ·
+<a href="https://github.com/apowell1" rel="noopener noreferrer" data-astro-cid-37fxchfa>GitHub</a> </p> </footer> </div> </body></html> 

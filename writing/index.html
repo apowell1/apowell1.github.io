@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en" data-astro-cid-37fxchfa> <head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="Astro v5.18.2"><meta name="description" content="Aaron Powell — mathematician and social scientist working at the intersection of math, CS, and quantitative modeling."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous"><title>Writing · Aaron Powell</title><script>
+  (function () {
+    function track(eventName, params) {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', eventName, params || {});
+      }
+    }
+
+    window.portfolioAnalytics = {
+      track: track,
+      cvDownload: function (extra) {
+        track('cv_download', extra || {});
+      },
+      projectClick: function (extra) {
+        track('project_click', extra || {});
+      },
+      protectedUnlockAttempt: function (extra) {
+        track('protected_unlock_attempt', extra || {});
+      },
+      protectedUnlockSuccess: function (extra) {
+        track('protected_unlock_success', extra || {});
+      },
+    };
+
+    document.addEventListener(
+      'click',
+      function (e) {
+        var el = e.target && e.target.closest ? e.target.closest('[data-ga-event]') : null;
+        if (!el) return;
+        var name = el.getAttribute('data-ga-event');
+        if (!name) return;
+        var params = {};
+        var label = el.getAttribute('data-ga-label');
+        var linkUrl = el.getAttribute('data-ga-url') || el.getAttribute('href');
+        if (label) params.event_label = label;
+        if (linkUrl) params.link_url = linkUrl;
+        track(name, params);
+      },
+      true
+    );
+  })();
+</script><link rel="stylesheet" href="/_astro/index.DIxW88Pv.css">
+<style>.item-title[data-astro-cid-cp3zdscb]{font-size:var(--text-xl)}
+</style></head> <body data-astro-cid-37fxchfa> <div class="site-shell" data-astro-cid-37fxchfa> <header class="site-nav" data-astro-cid-37fxchfa> <a class="site-nav__brand" href="/" data-astro-cid-37fxchfa>Aaron Powell</a> <nav class="site-nav__links" aria-label="Primary" data-astro-cid-37fxchfa> <a href="/" class="site-nav__link" data-astro-cid-37fxchfa> About </a><a href="/projects/" class="site-nav__link" data-astro-cid-37fxchfa> Projects </a><a href="/research/" class="site-nav__link" data-astro-cid-37fxchfa> Research </a><a href="/cv/" class="site-nav__link" data-astro-cid-37fxchfa> CV </a><a href="/writing/" class="site-nav__link is-active" aria-current="page" data-astro-cid-37fxchfa> Writing </a> </nav> </header> <main class="site-main" data-astro-cid-37fxchfa>  <header class="page-header" data-astro-cid-cp3zdscb> <h1 data-astro-cid-cp3zdscb>Writing</h1> <p data-astro-cid-cp3zdscb>Optional notes and short pieces. Add Markdown under <code data-astro-cid-cp3zdscb>content/writing/</code>.</p> </header> <p class="placeholder-note" data-astro-cid-cp3zdscb>Nothing published yet.</p> </main> <footer class="site-footer" data-astro-cid-37fxchfa> <p data-astro-cid-37fxchfa>
+© 2026 Aaron Powell ·
+<a href="https://www.linkedin.com/in/aaronpowell-ucla/" rel="noopener noreferrer" data-astro-cid-37fxchfa>LinkedIn</a> ·
+<a href="https://github.com/apowell1" rel="noopener noreferrer" data-astro-cid-37fxchfa>GitHub</a> </p> </footer> </div> </body></html> 
